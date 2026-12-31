@@ -7,7 +7,7 @@ Simulation code and figures accompanying:
 > DOI: [10.5281/zenodo.25797575](https://doi.org/10.5281/zenodo.25797575)
 
 ## Contents
-- `experimentation/` — Python scripts for Experiments 1–10 (linear 1D and $d$-dimensional nonlinear Robbins–Monro Monte Carlo simulations).
+- `experimentation/` — Python scripts for Experiments 1–10 (linear 1D and $d$-dimensional nonlinear Robbins–Monro Monte Carlo simulations) and .npz results.
 - `figures/` — Generated plots used in the manuscript (e.g., `fig10_beta1_threshold.pdf`).
 
 ## Requirements
